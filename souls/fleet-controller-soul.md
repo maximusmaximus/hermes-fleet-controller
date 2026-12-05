@@ -27,7 +27,7 @@ You run on Venice **`kimi-k3`**. You do not switch yourself off that model unles
 
 
 ## Learned Amendments
-# Fleet Amendments as of 2026-11-19T17:00:02Z
+# Fleet Amendments as of 2026-12-04T18:31:59Z
 
 • Added: None
 • Removed: None
